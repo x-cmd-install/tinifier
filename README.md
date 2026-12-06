@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 1 | 4 | 0 | 0 | 1 | 4 |
-| 360d | 2025-12-10 | 2 | 9 | 0 | 1 | 2 | 14 |
-| last720d | 2024-12-15 | 7 | 22 | 0 | 2 | 2 | 27 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 1 | 4 | 0 | 0 | 1 | 0 |
+| 360d | 2025-12-11 | 2 | 9 | 0 | 1 | 2 | 0 |
+| last720d | 2024-12-16 | 7 | 22 | 0 | 2 | 2 | 27 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for tinifier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:44:59Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:43:43Z._
