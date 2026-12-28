@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7556944,
       "digest": "sha256:94e67f107a152f61d2a1e8e54e93b5202989189c59520ba72d2a2593b7283a30",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-09-01T09:38:11Z",
       "updated_at": "2026-09-01T09:38:12Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-darwin-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3205270,
       "digest": "sha256:52a3ea9c4b6e83db838d35ecacf9bb32a0568a5e7ce5548bddf5e6a85a6369bc",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-09-01T09:38:13Z",
       "updated_at": "2026-09-01T09:38:14Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-darwin-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6963378,
       "digest": "sha256:710468944847d0d208119611e555c428bc8c8f2fb6646b9ee0dcb5b51520f732",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-09-01T09:38:12Z",
       "updated_at": "2026-09-01T09:38:12Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-darwin-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2946279,
       "digest": "sha256:489df2c9d81c064c42bb8ad6cb440840fd3f5ef2e7e5ccf1962def0fd2b74087",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-09-01T09:38:12Z",
       "updated_at": "2026-09-01T09:38:13Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-darwin-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 7385248,
       "digest": "sha256:5d1ca6e9bf3747847e6f054090728a9e18c2bc0ad57a1395b33fc8e3df871088",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-09-01T09:38:10Z",
       "updated_at": "2026-09-01T09:38:10Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-amd64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3257945,
       "digest": "sha256:29d881723896fe06c0eb8ea705434652ce76bbba051c79f3f27ec110fd2ec84d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-09-01T09:38:14Z",
       "updated_at": "2026-09-01T09:38:15Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-amd64.apk"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3147824,
       "digest": "sha256:6fceff18046ab789a185d35c814f474d08a8f95d192ac5a88afa41f3c90246ba",
-      "download_count": 130,
+      "download_count": 135,
       "created_at": "2026-09-01T09:38:13Z",
       "updated_at": "2026-09-01T09:38:14Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-amd64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3166321,
       "digest": "sha256:57e6d2603a162f53570cf17b3b98099ee241c516cf04fcd23df5a789b3ecb9be",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-09-01T09:38:14Z",
       "updated_at": "2026-09-01T09:38:14Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-arm.apk"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 6815904,
       "digest": "sha256:c6c37d3f37d652140bd096bbb9e528141aa9633c1d43aa9f12318b3374d67967",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-09-01T09:38:10Z",
       "updated_at": "2026-09-01T09:38:10Z",
       "browser_download_url": "https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-arm64"
