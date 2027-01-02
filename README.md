@@ -33,7 +33,7 @@ Total: **8,874** lines of code across **53** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.1.3` (2026-09-01)
-- **Last commit**: 2026-09-01
+- **Last commit**: 2027-01-01
 - **Assets in release**: 32
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **8,874** lines of code across **53** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 166 · **Open PRs**: 1 · **Closed issues**: 11 · **Open issues**: 3 · **Commits**: 280
+- **Releases**: 26 · **Merged PRs**: 167 · **Open PRs**: 0 · **Closed issues**: 11 · **Open issues**: 3 · **Commits**: 281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-07-05 | 1 | 2 | 1 | 0 | 1 | 2 |
-| 360d | 2026-01-06 | 2 | 9 | 1 | 1 | 2 | 14 |
-| last720d | 2025-01-11 | 7 | 19 | 1 | 2 | 2 | 24 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 1 | 0 | 0 | 1 | 1 |
+| 90d | 2026-10-04 | 0 | 1 | 0 | 0 | 1 | 1 |
+| last180d | 2026-07-06 | 1 | 3 | 0 | 0 | 1 | 3 |
+| 360d | 2026-01-07 | 2 | 10 | 0 | 1 | 2 | 15 |
+| last720d | 2025-01-12 | 7 | 20 | 0 | 2 | 2 | 25 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for tinifier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:03:39Z._
